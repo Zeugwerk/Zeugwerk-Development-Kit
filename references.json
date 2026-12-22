@@ -1,7 +1,6 @@
 {
     "version": "1.6.0.0",
     "provides": ["Zeugwerk Framework"],
-    "twinpack": "release/1.6",
     "repositories":     [
                 {
             "name": "Zeugwerk-Framework",
